@@ -71,6 +71,7 @@ The following operating systems have been successfully compiled and tested:
 - **AROS** – ABIv0, 32-bit
 - **ReactOS**
 - **FreeBSD**
+- **ToaruOS**
 
 
 ### ⚠️ Experimental / Unsuccessful Platforms
@@ -115,15 +116,19 @@ https://github.com/user-attachments/assets/48d7d831-3c63-4bca-b965-71ed85cd3744
 
 | macOS | Linux |
 |:---:|:---:|
-| ![macOS](https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/MacOS_gpBASIC.png) | ![Linux](https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/Linux_gpBASIC.png) |
+| <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/MacOS_gpBASIC.png" alt="macOS" width="500"> | <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/Linux_gpBASIC.png" alt="Linux" width="500"> |
 
 | Haiku OS | DOS |
 |:---:|:---:|
-| ![Haiku OS](https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/Haiku_gpBASIC.png) | ![FreeDOS](https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/FreeDOS_gpBASIC.png) |
+| <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/Haiku_gpBASIC.png" alt="Haiku" width="500"> | <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/FreeDOS_gpBASIC.png" alt="FreeDOS" width="500"> |
 
-| AROS |
-|:---:|
-| ![AROS](https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/AROS_gpBASIC.png) |
+| AROS | FreeBSD |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/AROS_gpBASIC.png" alt="AROS" width="500"> | <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/FreeBSD.png" alt="FreeBSD" width="500"> |
+
+| ReactOS | ToaruOS |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/ReactOS_2.png" alt="ReactOS" width="500"> | <img src="https://raw.githubusercontent.com/GearPlot/gpbasic/refs/heads/main/screenshots/ToaruOS.png" alt="ToaruOS" width="500"> |
 
 **[View More Screenshots](https://github.com/GearPlot/gpbasic/tree/main/screenshots)**
 
@@ -135,4 +140,4 @@ https://github.com/user-attachments/assets/48d7d831-3c63-4bca-b965-71ed85cd3744
 <br>
 <br>
 
-updated on: 2026-11-20
+updated on: 2026-12-05
